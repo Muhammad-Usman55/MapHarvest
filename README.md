@@ -3,7 +3,7 @@
 **Owner & Developer:** Muhammad Usman Shahid  
 **Version:** 2.0.0  
 **License:** ISC  
-**Default Admin Credentials:** Gmail `usman` (or `usman@gmail.com`) / Password `@oZhQ95X`
+**Security notice:** Previously documented default administrator credentials must be rotated before deployment. Do not reuse or publish credentials.
 
 MapHarvest is a premium, developer-friendly web application designed to scrape business details from Google Maps **completely automatically and without needing any API key**. It runs a local headless browser session, automates searches, scrolls through listings, extracts business details, saves records directly to server-side JSON databases, and syncs states across devices.
 
@@ -490,3 +490,8 @@ Every user action is logged with the following structure:
 ## 📄 License
 
 ISC License — © Muhammad Usman Shahid
+
+
+## Security and data privacy
+
+Do not deploy with default credentials. Rotate any previously exposed credential, review the current source and Git history, and replace committed authentication and user records with a secure deployment configuration. Existing tracked user databases are not removed by ignore rules. Use only data you are authorized to process, respect service terms and privacy requirements, and do not use collected contact information for unsolicited messaging.
