@@ -7,3 +7,12 @@ yarn-error.log*
 .env
 .directory
 .gemini/
+
+# Local secrets and private records
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+/users.json
+/exports/
